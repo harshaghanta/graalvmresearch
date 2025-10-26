@@ -1,0 +1,20 @@
+[
+  {
+    "name": "com.microsoft.sqlserver.jdbc.SQLServerDriver",
+    "methods": [
+      { "name": "<init>", "parameterTypes": [] }
+    ]
+  },
+  {
+    "name": "com.microsoft.sqlserver.jdbc.SQLServerConnection",
+    "methods": [
+      { "name": "<init>", "parameterTypes": ["java.lang.String"] }
+    ]
+  },
+  {
+    "name": "java.sql.DriverManager",
+    "methods": [
+      { "name": "getConnection", "parameterTypes": ["java.lang.String", "java.util.Properties"] }
+    ]
+  }
+]

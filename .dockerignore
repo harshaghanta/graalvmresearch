@@ -1,0 +1,26 @@
+# Ignore files that shouldn't be in Docker context
+.git
+.gitignore
+README.md
+Dockerfile
+.dockerignore
+docker-compose.yml
+.mvn/wrapper/maven-wrapper.jar
+target/
+!target/graalvmresearch
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp

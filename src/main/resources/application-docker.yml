@@ -1,0 +1,29 @@
+spring:
+  application:
+    name: graalvmresearch
+
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:sqlserver://sqlserver:1433;databaseName=graalvmdb;encrypt=true;trustServerCertificate=true}
+    driver-class-name: com.microsoft.sqlserver.jdbc.SQLServerDriver
+    username: ${SPRING_DATASOURCE_USERNAME:sa}
+    password: ${SPRING_DATASOURCE_PASSWORD:YourStrong@Passw0rd}
+    hikari:
+      connection-timeout: 60000
+      maximum-pool-size: 10
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.SQLServerDialect
+        '[format_sql]': true
+        jdbc:
+          '[time_zone]': UTC
+
+logging:
+  level:
+    '[com.sharshag.graalvmresearch]': DEBUG
+    '[org.hibernate.SQL]': DEBUG
+    '[org.hibernate.type.descriptor.sql.BasicBinder]': TRACE
